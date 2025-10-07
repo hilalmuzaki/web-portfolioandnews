@@ -1,0 +1,184 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.standard-layout-first-section-1 {
+    @apply pt-16 pb-12 px-4 sm:px-20 sm:pb-20 space-y-12 sm:space-y-20;
+}
+
+.standard-layout-article-first-section-1 {
+    @apply pt-16 pb-12 px-4 sm:px-20 sm:pb-20 space-y-5;
+}
+
+.standard-layout-floating-navbar-section-1 {
+    @apply pt-20 sm:pt-24 pb-12 px-4 sm:px-20 sm:pb-20 space-y-12 sm:space-y-20;
+}
+
+.standard-layout-section-1 {
+    @apply px-4 py-12 sm:p-20 space-y-12 sm:space-y-20;
+}
+
+.standard-layout-internal-section-1 {
+    @apply pt-[72px] sm:pt-8 pb-12 px-4 sm:px-12 space-y-12;
+}
+
+.standard-layout-internal-show-section-1 {
+    @apply pt-[72px] sm:pt-8 pb-12 px-4 sm:px-[10%] lg:px-[20%] space-y-12;
+}
+
+.standard-layout-data-section-1 {
+    @apply pt-[48px] sm:pt-8 pb-12 px-4 sm:px-12 space-y-12;
+}
+
+.standard-title-2 {
+    @apply leading-normal text-[42px] sm:text-[44px] lg:text-[47px] font-bold;
+}
+
+.standard-title-1 {
+    @apply leading-normal text-[26px] sm:text-[27px] lg:text-[29px] font-bold;
+}
+
+.standard-paragraph-1 {
+    @apply leading-normal text-[16px] sm:text-[17px] lg:text-[18px] font-normal;
+}
+
+.standard-title-loop-1 {
+    @apply leading-normal text-[18px] sm:text-[19px] lg:text-[20px] font-bold;
+}
+
+.standard-title-page-admin-1 {
+    @apply leading-normal text-[18px] sm:text-[24px] lg:text-[30px] font-bold;
+}
+
+.standard-title-menu-nav-1 {
+    @apply px-1.5 leading-normal text-[8px] sm:text-[10px] font-light;
+}
+
+.standard-icon-link-logo-1 {
+    @apply size-10 lg:size-12 text-u_light hover:text-u_third;
+}
+
+.standard-title-loop-post-1 {
+    @apply leading-normal text-[16px] sm:text-[17px] lg:text-[18px] font-bold;
+}
+
+.standard-description-loop-post-1 {
+    @apply leading-normal text-[14px] sm:text-[15px] lg:text-[16px] font-normal;
+}
+
+.standard-time-1 {
+    @apply leading-normal text-[8px] sm:text-[10px] lg:text-[12px] font-light;
+}
+
+.standard-extra-1 {
+    @apply leading-normal text-[8px] sm:text-[10px] lg:text-[12px] font-light;
+}
+
+.standard-label-data-1 {
+    @apply w-full text-sm lg:text-base font-semibold text-u_light;
+}
+
+.standard-input-data-1 {
+    @apply w-full rounded-xl bg-transparent border border-u_light text-u_light;
+}
+
+.icon-1 {
+    @apply size-4 lg:size-5;
+}
+
+.standard-submit-data-1 {
+    @apply px-5 py-2 text-base rounded-xl bg-u_third hover:bg-u_secondary text-u_light;
+}
+
+.submit-button-1 {
+    @apply px-5 py-2 text-sm sm:text-base font-semibold bg-u_third hover:bg-u_secondary rounded-xl flex items-center;
+}
+
+.button-only-text-red-1 {
+    @apply  leading-normal text-[14px] sm:text-[15px] lg:text-[16px] font-light text-u_red_1 hover:text-u_red_2 cursor-pointer;
+}
+
+.delete-link-1 {
+@apply w-fit px-1.5 sm:px-2 py-1 bg-u_red_2 hover:bg-u_red_hover_1 text-u_light rounded-xl flex items-center lg:transition-transform lg:duration-200 lg:hover:scale-110 cursor-pointer;
+}
+
+.delete-link-text-fixed-1 {
+    @apply px-5 py-2 text-sm sm:text-base font-semibold bg-u_red_2 hover:bg-u_red_hover_1 text-u_light rounded-xl flex items-center;
+}
+
+.button-text-fit-fixed-1 {
+    @apply flex w-fit px-5 py-2 items-center justify-center text-sm sm:text-base font-semibold bg-u_third text-u_light hover:bg-u_secondary rounded-xl cursor-pointer;
+}
+
+.button-text-fit-fixed-2 {
+    @apply flex w-fit px-5 py-2 items-center justify-center text-sm sm:text-base font-semibold bg-u_third text-u_light hover:bg-u_dark_1 rounded-xl cursor-pointer;
+}
+
+.button-text-full-fixed-1 {
+    @apply w-full flex py-2 items-center justify-center text-sm sm:text-base font-semibold bg-u_third text-u_light hover:bg-u_secondary rounded-xl cursor-pointer;
+}
+
+.button-text-full-fixed-2 {
+    @apply w-full flex py-2 items-center justify-center text-sm sm:text-base font-semibold bg-u_third text-u_light hover:bg-u_dark_1 rounded-xl cursor-pointer;
+}
+
+.button-text-full-scale-110-1 {
+    @apply w-full flex py-2 items-center justify-center text-sm sm:text-base font-semibold bg-u_third text-u_light hover:bg-u_secondary rounded-xl lg:transition-transform lg:duration-200 lg:hover:scale-110 cursor-pointer;
+}
+
+.button-text-full-scale-110-2 {
+    @apply w-full flex py-2 items-center justify-center text-sm sm:text-base font-semibold bg-u_third text-u_light hover:bg-u_dark_1 rounded-xl lg:transition-transform lg:duration-200 lg:hover:scale-110 cursor-pointer;
+}
+
+.button-link-icon-fit-fixed-1 {
+    @apply flex w-fit px-1.5 sm:px-2 py-1 items-center bg-u_third hover:bg-u_secondary text-u_light rounded-xl cursor-pointer;
+}
+
+.button-link-icon-fit-fixed-2 {
+    @apply flex w-fit px-1.5 sm:px-2 py-1 items-center bg-u_third hover:bg-u_dark_1 text-u_light rounded-xl cursor-pointer;
+}
+
+.button-link-icon-fit-scale-110-1 {
+    @apply flex w-fit px-1.5 sm:px-2 py-1 items-center bg-u_third hover:bg-u_secondary text-u_light rounded-xl lg:transition-transform lg:duration-200 lg:hover:scale-110 cursor-pointer;
+}
+
+.button-link-icon-fit-scale-110-2 {
+    @apply flex w-fit px-1.5 sm:px-2 py-1 items-center bg-u_third hover:bg-u_dark_1 text-u_light rounded-xl lg:transition-transform lg:duration-200 lg:hover:scale-110 cursor-pointer;
+}
+
+.link-text-1 {
+    @apply leading-normal text-[12px] sm:text-[13px] lg:text-[14px] font-normal text-u_light hover:text-u_third cursor-pointer;
+}
+
+.link-text-2 {
+    @apply leading-normal text-[12px] sm:text-[13px] lg:text-[14px] font-normal text-u_light hover:text-u_secondary cursor-pointer;
+}
+
+/* Contoh styling untuk link aktif */
+.active-nav-link {
+    font-weight: bold;
+    color: #3B82F6; /* Contoh warna biru */
+    text-decoration: underline;
+}
+
+/* table series start */
+.div-before-table-1 {
+    @apply rounded-2xl overflow-x-auto border border-u_third h-fit;
+}
+
+.table-thead-tr-1 {
+    @apply text-sm lg:text-lg font-bold divide-x divide-u_third;
+}
+
+.table-tbody-1 {
+    @apply divide-y divide-u_third;
+}
+
+.table-tbody-tr-1 {
+    @apply divide-x divide-u_third;
+}
+
+.table-td-empty-1 {
+    @apply px-5 py-2 text-center standard-extra-1;
+}
+/* table series end */

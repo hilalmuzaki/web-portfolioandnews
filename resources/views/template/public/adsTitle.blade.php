@@ -1,0 +1,1 @@
+<p class="leading-normal text-[8px] sm:text-[9px] lg:text-[10px] font-light">advertisement</p>
