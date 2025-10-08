@@ -1,5 +1,5 @@
 @extends('layouts.public.programming.web')
-@section('title', 'Hilal Muzaki')
+@section('title', 'Home')
 @section('content')
     <!-- hero section start -->
     <section class="w-full pt-16 bg-u_primary text-u_light">

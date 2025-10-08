@@ -1,5 +1,5 @@
 @extends('layouts.admin.admin')
-@section('title', 'Dashboard Article - Hilal Muzaki')
+@section('title', 'Dashboard Article')
 @section('content')
     <section class="standard-layout-internal-section-1">
         <div class="space-y-2.5">

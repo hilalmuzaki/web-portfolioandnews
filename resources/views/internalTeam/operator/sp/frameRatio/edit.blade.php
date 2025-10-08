@@ -1,5 +1,5 @@
 @extends('layouts.operator.operator')
-@section('title', 'Edit Frame Ratio - Sports Portfolio - Hilal Muzaki')
+@section('title', 'Edit Frame Ratio - Sports Portfolio')
 @section('content')
     <section class="standard-layout-data-section-1">
         <form action="{{ route('spFrame.update', $spFrame->id) }}" method="POST" class="space-y-5">

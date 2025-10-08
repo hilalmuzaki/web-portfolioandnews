@@ -1,5 +1,5 @@
 @extends('layouts.auth.auth')
-@section('title', 'Login - Hilal Muzaki')
+@section('title', 'Login')
 @section('content')
     <section class="flex w-[90%] fixed inset-0 place-content-center place-self-center justify-between bg-u_primary rounded-2xl lg:rounded-3xl shadow-xl shadow-u_third">
         <section class="hidden sm:block sm:w-[35%] rounded-l-3xl ml-auto mt-auto bottom-0 right-0">

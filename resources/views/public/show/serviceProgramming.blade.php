@@ -1,5 +1,5 @@
 @extends('layouts.public.programming.web')
-@section('title', $service->title . ' - Hilal Muzaki')
+@section('title', $service->title)
 @section('content')
     <section class="standard-layout-first-section-1">
         <div class="space-y-5">

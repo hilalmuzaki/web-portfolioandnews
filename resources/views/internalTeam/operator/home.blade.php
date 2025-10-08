@@ -1,5 +1,5 @@
 @extends('layouts.operator.operator')
-@section('title', 'Dashboard Operator - Hilal Muzaki')
+@section('title', 'Dashboard Operator')
 @section('content')
     <section class="standard-layout-internal-section-1">
         <div class="space-y-5">

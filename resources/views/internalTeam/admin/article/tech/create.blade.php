@@ -1,5 +1,5 @@
 @extends('layouts.admin.admin')
-@section('title', 'Create Programming Portfolio - Hilal Muzaki')
+@section('title', 'Create Tech Article')
 @section('content')
     <section class="standard-layout-data-section-1">
         <form id="form" action="{{ route('techArticle.store') }}" method="POST" enctype="multipart/form-data"

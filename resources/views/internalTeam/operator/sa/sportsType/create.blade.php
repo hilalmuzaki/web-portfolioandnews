@@ -1,5 +1,5 @@
 @extends('layouts.operator.operator')
-@section('title', 'Create Sports Type - Sports Article - Hilal Muzaki')
+@section('title', 'Create Sports Type - Sports Article')
 @section('content')
     <section class="standard-layout-data-section-1">
         <form action="{{ route('saSportsType.store') }}" method="POST" class="space-y-5">

@@ -47,6 +47,6 @@ class RegisteredUserController extends Controller
 
         event(new Registered($user));
 
-        return redirect()->route('headOperator.home')->with(['message' => 'Account Created']);
+        return redirect()->route('leader.home')->with(['message' => 'Account Created']);
     }
 }

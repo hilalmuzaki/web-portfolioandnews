@@ -22,7 +22,7 @@
                                 <td class="px-5 py-2">{{ $saFC->user->name ?? 'Team' }}</td>
                                 <td class="px-5 py-2 whitespace-nowrap">
                                     <div class="flex justify-center items-center gap-x-2">
-                                        <a href="{{ route('saFootballCategory.edit', ['saFootballCategory' => $saFC->name]) }}"
+                                        <a href="{{ route('saFootballCategory.edit', $saFC->id) }}"
                                             class="button-link-icon-fit-scale-110-1"><x-heroicon-s-pencil
                                                 class="icon-1" /></a>
                                         <form action="{{ route('saFootballCategory.destroy', $saFC->id) }}"

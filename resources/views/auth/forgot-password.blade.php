@@ -1,5 +1,5 @@
 @extends('layouts.self.fixedPage1')
-@section('title', 'Email for password reset link - Hilal Muzaki')
+@section('title', 'Email for password reset link')
 @section('content')
     <div class="space-y-5">
         <div class="mb-4 text-sm">

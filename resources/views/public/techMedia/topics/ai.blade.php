@@ -1,5 +1,5 @@
 @extends('layouts.public.techMedia.web')
-@section('title', 'Artificial Intelligence - Hilal Muzaki')
+@section('title', 'Artificial Intelligence')
 @section('content')
     <section class="standard-layout-article-first-section-1">
         <div class="space-y-10">

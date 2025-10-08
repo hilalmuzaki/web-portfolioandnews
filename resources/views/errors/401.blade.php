@@ -1,5 +1,5 @@
 @extends('layouts.self.error.error')
-@section('title', '401 | Unauthorized - Hilal Muzaki')
+@section('title', '401 | Unauthorized')
 @section('content')
     <div class="flex flex-col lg:flex-row justify-center items-center lg:space-x-5">
         <x-css-danger class="size-28 lg:size-24" />

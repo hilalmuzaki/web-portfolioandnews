@@ -1,5 +1,5 @@
 @extends('layouts.public.programming.web')
-@section('title', $programmingPortfolio->title . ' - Hilal Muzaki')
+@section('title', $programmingPortfolio->title)
 @section('content')
     <section class="w-full justify-center py-16 px-4 sm:px-32 lg:px-52 space-y-5">
         {{-- content --}}

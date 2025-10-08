@@ -1,5 +1,5 @@
 @extends('layouts.public.techMedia.web')
-@section('title', 'Tech Media')
+@section('title', 'Home')
 @section('content')
     <!-- hero section start -->
     <section class="pt-16 px-4 sm:px-20 pb-4 sm:pb-10 space-y-5 bg-u_primary">

@@ -1,5 +1,5 @@
 @extends('layouts.operator.operator')
-@section('title', 'Create Category - Sports Portfolio - Hilal Muzaki')
+@section('title', 'Create Category - Sports Portfolio')
 @section('content')
     <section class="standard-layout-data-section-1">
         <form action="{{ route('spCategory.store') }}" method="POST" class="space-y-5">

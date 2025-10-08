@@ -1,5 +1,5 @@
 @extends('layouts.public.programming.search')
-@section('title', 'Search Portfolio & Service - Hilal Muzaki')
+@section('title', 'Search ' . $searchResult)
 @section('content')
     <section class="standard-layout-floating-navbar-section-1">
         <div class="space-y-5">

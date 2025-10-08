@@ -1,7 +1,7 @@
 @extends('layouts.self.fixedPage1')
-@section('title', 'Confirm password - Hilal Muzaki')
+@section('title', 'Confirm password')
 @section('content')
-    <div class="mb-4 text-sm text-gray-600 dark:text-gray-400">
+    <div class="mb-4 text-sm">
         {{ __('This is a secure area of the application. Please confirm your password before continuing.') }}
     </div>
 

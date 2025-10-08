@@ -1,5 +1,5 @@
 @extends('layouts.operator.operator')
-@section('title', 'Edit Topic - Tech Article - Hilal Muzaki')
+@section('title', 'Edit Topic - Tech Article')
 @section('content')
     <section class="standard-layout-data-section-1">
         <form action="{{ route('taTopic.update', $taTopic->id) }}" method="POST" class="space-y-5">

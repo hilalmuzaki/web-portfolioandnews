@@ -1,5 +1,5 @@
 @extends('layouts.public.techMedia.web')
-@section('title', $techArticle->title . ' - Tech Media')
+@section('title', $techArticle->title)
 @section('content')
     <section class="pt-16 pb-4 sm:pb-10 px-4 sm:px-20 space-y-5 bg-u_primary">
         {{-- head --}}

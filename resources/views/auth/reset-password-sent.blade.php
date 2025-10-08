@@ -1,5 +1,5 @@
 @extends('layouts.self.fixedPage1')
-@section('title', 'Password reset link - Hilal Muzaki')
+@section('title', 'Password reset link')
 @section('content')
     @if (session('sent_to_email'))
         @php

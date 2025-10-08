@@ -1,5 +1,5 @@
 @extends('layouts.admin.admin')
-@section('title', $programmingPortfolio->title . ' - Programming Portfolio - Hilal Muzaki')
+@section('title', $programmingPortfolio->title . ' - Programming Portfolio')
 @section('content')
     @include('template.internalTeam.show.portfolioAdmin1', [
         'back' => route('pp.main'),

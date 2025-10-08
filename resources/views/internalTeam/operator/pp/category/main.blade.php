@@ -22,7 +22,7 @@
                                 <td class="px-5 py-2">{{ $ppC->user->name ?? 'Team' }}</td>
                                 <td class="px-5 py-2 whitespace-nowrap">
                                     <div class="flex justify-center items-center gap-x-2">
-                                        <a href="{{ route('ppCategory.edit', ['ppCategory' => $ppC->name]) }}"
+                                        <a href="{{ route('ppCategory.edit', $ppC->id) }}"
                                             class="button-link-icon-fit-scale-110-1"><x-heroicon-s-pencil
                                                 class="icon-1" /></a>
                                         <form action="{{ route('ppCategory.destroy', $ppC->id) }}" method="POST"

@@ -8,17 +8,17 @@ use App\Http\Controllers\Controller;
 use Illuminate\Support\Facades\Auth;
 use App\Http\Controllers\ProfileController;
 
-class HeadOperatorController extends Controller
+class LeaderController extends Controller
 {
     public function home()
     {
         $user = User::oldest()->paginate(20)->onEachSide(1);
-        return view('internalTeam.headOperator.home', compact('user'));
+        return view('internalTeam.leader.home', compact('user'));
     }
 
     public function profileSelf(User $user, Request $request)
     {
-        return view('internalTeam.headOperator.profileSelf', [
+        return view('internalTeam.leader.profileSelf', [
             'user' => $request->user(),
         ]);
     }

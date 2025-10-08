@@ -1,5 +1,5 @@
 @extends('layouts.admin.admin')
-@section('title', 'Search ' . $searchResult . ' - Hilal Muzaki')
+@section('title', 'Search ' . $searchResult)
 @section('content')
     <section class="standard-layout-internal-section-1">
         <div class="space-y-[10px]">

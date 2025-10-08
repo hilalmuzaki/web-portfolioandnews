@@ -1,5 +1,5 @@
-@extends('layouts.headOperator.headOperator')
-@section('title', 'Add Member - Hilal Muzaki')
+@extends('layouts.leader.leader')
+@section('title', 'Add Member')
 @section('content')
     <section class="standard-layout-floating-navbar-section-1">
         <div class="w-[95%] sm:w-[90%] lg:w-[60%] place-self-center">
@@ -37,7 +37,7 @@
                         <x-input-label for="role" :value="__('Role')" />
                         <select name="role" id="role"
                             class="block mt-1 w-full bg-transparent border border-u_light rounded-xl">
-                            <option class="bg-u_primary" value="headOperator">Head Operator</option>
+                            <option class="bg-u_primary" value="leader">Leader</option>
                             <option class="bg-u_primary" value="operator">Operator</option>
                             <option class="bg-u_primary" value="admin">Admin</option>
                         </select>

@@ -1,5 +1,5 @@
 @extends('layouts.operator.operator')
-@section('title', 'Edit Football Category - Sports Article - Hilal Muzaki')
+@section('title', 'Edit Football Category - Sports Article')
 @section('content')
     <section class="standard-layout-data-section-1">
         <form action="{{ route('saFootballCategory.update', $saFootballCategory->id) }}" method="POST" class="space-y-5">

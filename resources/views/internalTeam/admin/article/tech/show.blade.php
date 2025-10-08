@@ -1,5 +1,5 @@
 @extends('layouts.admin.admin')
-@section('title', $techArticle->title . ' - Tech Article - Hilal Muzaki')
+@section('title', $techArticle->title . ' - Tech Article')
 @section('content')
     @include('template.internalTeam.show.articleAdmin1', [
         'back' => route('ta.main'),

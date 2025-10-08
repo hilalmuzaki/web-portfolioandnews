@@ -1,5 +1,5 @@
 @extends('layouts.public.techMedia.search')
-@section('title', 'Search Article - Tech Media')
+@section('title', 'Search Article ' . $searchResult)
 @section('content')
     <section class="standard-layout-floating-navbar-section-1">
         <div class="space-y-5">

@@ -1,5 +1,5 @@
 @extends('layouts.public.techMedia.web')
-@section('title', 'About Tech Media')
+@section('title', 'About')
 @section('content')
     <section class="w-full justify-center py-16 px-4 sm:px-32 lg:px-52 space-y-5">
         <div class="space-y-10">
@@ -11,7 +11,7 @@
                     practical tips for the digital world.</p>
             </div>
             <div class="flex flex-col justify-center space-y-2.5">
-                <a href="/tech-media/trends"
+                <a href="{{ route('techMedia.trends') }}"
                     class="standard-title-loop-1 text-center text-u_third hover:text-u_secondary">Trending News</a>
                 <div class="w-full">
                     @if ($trends->isEmpty())

@@ -1,5 +1,5 @@
 @extends('layouts.operator.operator')
-@section('title', 'Create Project Type - Programming Portfolio - Hilal Muzaki')
+@section('title', 'Create Project Type - Programming Portfolio')
 @section('content')
     <section class="standard-layout-data-section-1">
         <form action="{{ route('ppProjectType.store') }}" method="POST" class="space-y-5">

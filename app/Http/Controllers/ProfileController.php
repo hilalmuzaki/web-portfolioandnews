@@ -36,7 +36,7 @@ class ProfileController extends Controller
 
         $user->update($validatedData);
 
-        return redirect()->route('headOperator.home')->with(['message' => "Profile Updated"]);
+        return redirect()->route('leader.home')->with(['message' => "Profile Updated"]);
     }
 
     public function sendResetLink(Request $request): RedirectResponse
@@ -88,6 +88,6 @@ class ProfileController extends Controller
 
         $user->delete();
 
-        return redirect()->route('headOperator.home')->with(['message' => $userName . ' account has been deleted']);
+        return redirect()->route('leader.home')->with(['message' => $userName . ' account has been deleted']);
     }
 }

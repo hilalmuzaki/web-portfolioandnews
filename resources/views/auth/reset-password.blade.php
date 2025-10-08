@@ -1,5 +1,5 @@
 @extends('layouts.self.fixedPage1')
-@section('title', 'Reset password - Hilal Muzaki')
+@section('title', 'Reset password')
 @section('content')
     <form method="POST" action="{{ route('password.store') }}">
         @csrf

@@ -1,5 +1,5 @@
 @extends('layouts.public.techMedia.web')
-@section('title', 'Trending News - Tech Media')
+@section('title', 'Trending News')
 @section('content')
     <section class="standard-layout-article-first-section-1">
         <div class="space-y-10">

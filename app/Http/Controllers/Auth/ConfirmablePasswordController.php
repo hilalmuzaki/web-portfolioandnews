@@ -42,8 +42,8 @@ class ConfirmablePasswordController extends Controller
                 return redirect()->intended(route('admin.home'));
             case 'operator':
                 return redirect()->intended(route('operator.home'));
-            case 'headOperator':
-                return redirect()->intended(route('headOperator.home'));
+            case 'leader':
+                return redirect()->intended(route('leader.home'));
             default:
                 return redirect()->intended(route('internal.home'));
         }

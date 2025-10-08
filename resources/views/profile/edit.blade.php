@@ -1,4 +1,4 @@
-@extends('layouts.headOperator.headOperator')
+@extends('layouts.leader.leader')
 @section('title', 'Edit Profile of ' . $user->name)
 @section('content')
     <section class="standard-layout-floating-navbar-section-1">

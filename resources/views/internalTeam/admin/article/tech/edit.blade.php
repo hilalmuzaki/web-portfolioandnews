@@ -1,5 +1,5 @@
 @extends('layouts.admin.admin')
-@section('title', 'Edit - ' . $techArticle->title)
+@section('title', 'Edit ' . $techArticle->title)
 @section('content')
     <section class="standard-layout-data-section-1">
         <form id="form" action="{{ route('taUpdate', $techArticle->id) }}" method="POST" enctype="multipart/form-data"

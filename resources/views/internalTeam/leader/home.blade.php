@@ -1,5 +1,5 @@
-@extends('layouts.headOperator.headOperator')
-@section('title', 'Dashboard Head Operator - Hilal Muzaki')
+@extends('layouts.leader.leader')
+@section('title', 'Dashboard Leader')
 @section('content')
     <section class="standard-layout-floating-navbar-section-1 bg-u_dark_1">
         <div class="space-y-10">
@@ -31,7 +31,7 @@
                                         <td class="px-5 py-2">{{ $member->role }}</td>
                                         <td class="px-5 py-2 whitespace-nowrap">
                                             <div class="flex justify-center items-center gap-x-2">
-                                                <a href="{{ route('headOperator.profileUser', ['user' => $member->username]) }}"
+                                                <a href="{{ route('leader.profileUser', ['user' => $member->username]) }}"
                                                     class="button-link-icon-fit-scale-110-1"><x-heroicon-s-eye
                                                         class="icon-1" /></a>
                                                 <a href="{{ route('profile.edit', ['user' => $member->username]) }}"

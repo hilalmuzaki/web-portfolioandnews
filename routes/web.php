@@ -11,8 +11,8 @@ use App\Http\Controllers\Auth\VerifyEmailController;
 use App\Http\Controllers\Auth\NewPasswordController;
 use App\Http\Controllers\Auth\PasswordResetLinkController;
 use App\Http\Controllers\internal\AdminController;
-use App\Http\Controllers\internal\HeadOperatorController;
 use App\Http\Controllers\internal\OperatorController;
+use App\Http\Controllers\internal\LeaderController;
 use App\Http\Controllers\public\programmingController;
 use App\Http\Controllers\public\techMediaController;
 use App\Http\Controllers\ProfileController;
@@ -52,7 +52,7 @@ Route::prefix('tech-media')->group(function () {
     Route::get('/post/{techArticle:slug}', [techMediaController::class, 'taShow'])->name('selfShow.ta');
 });
 
-Route::prefix('theInternal=dx4Rcfy+fT86gyi')->group(function () {
+Route::prefix('internal-team')->group(function () {
 
     Route::get('', function () {
         return view('internalTeam.home');
@@ -62,7 +62,7 @@ Route::prefix('theInternal=dx4Rcfy+fT86gyi')->group(function () {
     Route::post('logout', [AuthenticatedSessionController::class, 'destroy'])->name('logout');
 
     // admin & headOperator only
-    Route::prefix('admin')->middleware(['auth', 'role:admin,headOperator'])->group(function () {
+    Route::prefix('admin')->middleware(['auth', 'role:admin,leader'])->group(function () {
         // main
         Route::get('', [AdminController::class, 'home'])->name('admin.home');
         Route::get('/search', [AdminController::class, 'search'])->name('searchAdmin');
@@ -105,8 +105,8 @@ Route::prefix('theInternal=dx4Rcfy+fT86gyi')->group(function () {
         Route::post('/trix-editor/delete', [trixEditorController::class, 'destroy'])->name('trixEditor.destroy');
     });
 
-    // operator & headOperator only
-    Route::prefix('operator')->middleware(['auth', 'role:operator,headOperator'])->group(function () {
+    // operator & leader only
+    Route::prefix('operator')->middleware(['auth', 'role:operator,leader'])->group(function () {
         // main
         Route::get('', [OperatorController::class, 'home'])->name('operator.home');
         Route::get('/profile', [OperatorController::class, 'profileSelf'])->name('operator.profileSelf');
@@ -124,57 +124,57 @@ Route::prefix('theInternal=dx4Rcfy+fT86gyi')->group(function () {
         // project type
         Route::resource('pp-project-type', ppProjectTypeController::class)->names('ppProjectType')->only('store', 'update', 'destroy');
         Route::get('/pp-project-type/create', [ppProjectTypeController::class, 'create'])->name('ppProjectType.create');
-        Route::get('/pp-project-type/edit/{ppProjectType:name}', [ppProjectTypeController::class, 'edit'])->name('ppProjectType.edit');
+        Route::get('/pp-project-type/edit/{ppProjectType}', [ppProjectTypeController::class, 'edit'])->name('ppProjectType.edit');
         // category
         Route::resource('pp-category', ppCategoryController::class)->names('ppCategory')->only('store', 'update', 'destroy');
         Route::get('/pp-category/create', [ppCategoryController::class, 'create'])->name('ppCategory.create');
-        Route::get('/pp-category/edit/{ppCategory:name}', [ppCategoryController::class, 'edit'])->name('ppCategory.edit');
+        Route::get('/pp-category/edit/{ppCategory}', [ppCategoryController::class, 'edit'])->name('ppCategory.edit');
         // pp atributes end
 
         // ta atributes start
         // topic
         Route::resource('ta-topic', taTopicController::class)->names('taTopic')->only('store', 'update', 'destroy');
         Route::get('/ta-topic/create', [taTopicController::class, 'create'])->name('taTopic.create');
-        Route::get('/ta-topic/edit/{taTopic:name}', [taTopicController::class, 'edit'])->name('taTopic.edit');
+        Route::get('/ta-topic/edit/{taTopic}', [taTopicController::class, 'edit'])->name('taTopic.edit');
         // ta atributes end
 
         // sp atributes start
         // project type
         Route::resource('sp-project-type', spProjectTypeController::class)->names('spProjectType')->only('store', 'update', 'destroy');
         Route::get('/sp-project-type/create', [spProjectTypeController::class, 'create'])->name('spProjectType.create');
-        Route::get('/sp-project-type/edit/{spProjectType:name}', [spProjectTypeController::class, 'edit'])->name('spProjectType.edit');
+        Route::get('/sp-project-type/edit/{spProjectType}', [spProjectTypeController::class, 'edit'])->name('spProjectType.edit');
         // category
         Route::resource('sp-category', spCategoryController::class)->names('spCategory')->only('store', 'update', 'destroy');
         Route::get('/sp-category/create', [spCategoryController::class, 'create'])->name('spCategory.create');
-        Route::get('/sp-category/edit/{spCategory:name}', [spCategoryController::class, 'edit'])->name('spCategory.edit');
+        Route::get('/sp-category/edit/{spCategory}', [spCategoryController::class, 'edit'])->name('spCategory.edit');
         // frame ratio
         Route::resource('sp-frame', spFrameController::class)->names('spFrame')->only('store', 'update', 'destroy');
         Route::get('/sp-frame/create', [spFrameController::class, 'create'])->name('spFrame.create');
-        Route::get('/sp-frame/edit/{spFrame:name}', [spFrameController::class, 'edit'])->name('spFrame.edit');
+        Route::get('/sp-frame/edit/{spFrame}', [spFrameController::class, 'edit'])->name('spFrame.edit');
         // sp atributes end
 
         // sa atributes start
         // sports type
         Route::resource('sa-sports-type', saSportsTypeController::class)->names('saSportsType')->only('store', 'update', 'destroy');
         Route::get('/sa-sports-type/create', [saSportsTypeController::class, 'create'])->name('saSportsType.create');
-        Route::get('/sa-sports-type/edit/{saSportsType:name}', [saSportsTypeController::class, 'edit'])->name('saSportsType.edit');
+        Route::get('/sa-sports-type/edit/{saSportsType}', [saSportsTypeController::class, 'edit'])->name('saSportsType.edit');
         // football category
         Route::resource('sa-football-category', saFootballCategoryController::class)->names('saFootballCategory')->only('store', 'update', 'destroy');
         Route::get('/sa-football-category/create', [saFootballCategoryController::class, 'create'])->name('saFootballCategory.create');
-        Route::get('/sa-football-category/edit/{saFootballCategory:name}', [saFootballCategoryController::class, 'edit'])->name('saFootballCategory.edit');
+        Route::get('/sa-football-category/edit/{saFootballCategory}', [saFootballCategoryController::class, 'edit'])->name('saFootballCategory.edit');
         // basketball category
         Route::resource('sa-basketball-category', saBasketballCategoryController::class)->names('saBasketballCategory')->only('store', 'update', 'destroy');
         Route::get('/sa-basketball-category/create', [saBasketballCategoryController::class, 'create'])->name('saBasketballCategory.create');
-        Route::get('/sa-basketball-category/edit/{saBasketballCategory:name}', [saBasketballCategoryController::class, 'edit'])->name('saBasketballCategory.edit');
+        Route::get('/sa-basketball-category/edit/{saBasketballCategory}', [saBasketballCategoryController::class, 'edit'])->name('saBasketballCategory.edit');
         // sa atributes end
     });
 
-    // headOperator only
-    Route::prefix('head-operator')->middleware(['auth', 'role:operator,headOperator'])->group(function () {
+    // leader only
+    Route::prefix('leader')->middleware(['auth', 'role:operator,leader'])->group(function () {
         // main
-        Route::get('', [HeadOperatorController::class, 'home'])->name('headOperator.home');
-        Route::get('/profile', [HeadOperatorController::class, 'profileSelf'])->name('headOperator.profileSelf');
-        Route::get('/user/{user:username}', [HeadOperatorController::class, 'profileUser'])->name('headOperator.profileUser');
+        Route::get('', [LeaderController::class, 'home'])->name('leader.home');
+        Route::get('/profile', [LeaderController::class, 'profileSelf'])->name('leader.profileSelf');
+        Route::get('/user/{user:username}', [LeaderController::class, 'profileUser'])->name('leader.profileUser');
 
         // member management
         Route::get('add-member', [RegisteredUserController::class, 'create'])->name('register');

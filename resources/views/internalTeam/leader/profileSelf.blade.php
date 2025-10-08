@@ -1,4 +1,4 @@
-@extends('layouts.headOperator.headOperator')
+@extends('layouts.leader.leader')
 @section('title', 'Profile of ' . $user->name)
 @section('content')
     <section class="standard-layout-floating-navbar-section-1">
@@ -32,7 +32,7 @@
                         account</a>
 
 
-                    <a href="{{ route('headOperator.profileUser', ['user' => $user->username]) }}"
+                    <a href="{{ route('leader.profileUser', ['user' => $user->username]) }}"
                         class="button-text-fit-fixed-1">Internal
                         Team Profile</a>
 

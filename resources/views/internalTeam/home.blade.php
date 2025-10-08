@@ -7,7 +7,7 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="icon" href="{{ asset('img/iconwebsite1.png') }}">
-    <title>Internal - Hilal Muzaki</title>
+    <title>Internal</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
     <link rel="stylesheet" type="text/css" href="{{ asset('css/trix.css') }}">
@@ -20,7 +20,7 @@
             <div class="space-y-2.5">
                 <a href="{{ route('admin.home') }}" class="button-text-full-scale-110-1">Admin</a>
                 <a href="{{ route('operator.home') }}" class="button-text-full-scale-110-1">Operator</a>
-                <a href="{{ route('headOperator.home') }}" class="button-text-full-scale-110-1">Head Operator</a>
+                <a href="{{ route('leader.home') }}" class="button-text-full-scale-110-1">Leader</a>
             </div>
         </div>
     </section>

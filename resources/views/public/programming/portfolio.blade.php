@@ -1,5 +1,5 @@
 @extends('layouts.public.programming.web')
-@section('title', 'Portfolio of Hilal Muzaki')
+@section('title', 'Portfolio')
 @section('content')
     <!-- portfolio section start -->
     <section class="standard-layout-first-section-1 bg-u_dark_1 text-u_light">

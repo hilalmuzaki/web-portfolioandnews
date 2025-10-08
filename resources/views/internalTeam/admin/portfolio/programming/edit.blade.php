@@ -1,5 +1,5 @@
 @extends('layouts.admin.admin')
-@section('title', 'Edit - ' . $programmingPortfolio->title)
+@section('title', 'Edit ' . $programmingPortfolio->title)
 @section('content')
     <section class="standard-layout-data-section-1">
         <form id="form" action="{{ route('ppUpdate', $programmingPortfolio->id) }}" method="POST"

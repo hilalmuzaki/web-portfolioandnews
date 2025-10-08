@@ -1,5 +1,5 @@
 @extends('layouts.operator.operator')
-@section('title', 'Create Service - Hilal Muzaki')
+@section('title', 'Create Service')
 @section('content')
     <section class="standard-layout-data-section-1">
         <form id="form" action="{{ route('servicePost.update', $service->id) }}" method="POST" enctype="multipart/form-data"
