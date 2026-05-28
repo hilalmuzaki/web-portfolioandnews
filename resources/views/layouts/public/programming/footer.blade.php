@@ -26,7 +26,7 @@
             <div class="space-y-2.5">
                 <H1 class="standard-title-1 font-bold">Social Media</H1>
                 <div class="flex space-x-4 sm:space-x-5 lg:space-x-6">
-                    <a href="https://instagram.com/muzaki_hilal" target="_blank"
+                    <a href="https://instagram.com/hilal8muzaki" target="_blank"
                         rel="noopener noreferrer"><x-bi-instagram class="standard-icon-link-logo-1" /></a>
                     <a href="https://github.com/hilalmuzaki" target="_blank" rel="noopener noreferrer"><x-bi-github
                             class="standard-icon-link-logo-1" /></a>
