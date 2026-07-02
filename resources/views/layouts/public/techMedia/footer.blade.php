@@ -29,7 +29,7 @@
                     <a href="https://github.com/hilalmuzaki" target="_blank" rel="noopener noreferrer"><x-bi-github class="standard-icon-link-logo-1" /></a>
                     <a href="https://linkedin.com/in/hilalmuzaki" target="_blank" rel="noopener noreferrer"><x-bi-linkedin
                             class="standard-icon-link-logo-1" /></a>
-                    <a href="https://www.tiktok.com/@hilalmuzakiii" target="_blank" rel="noopener noreferrer"><x-bi-tiktok class="standard-icon-link-logo-1" /></a>
+                    <a href="https://www.tiktok.com/@hilal8muzaki" target="_blank" rel="noopener noreferrer"><x-bi-tiktok class="standard-icon-link-logo-1" /></a>
                 </div>
             </div>
         </div>
