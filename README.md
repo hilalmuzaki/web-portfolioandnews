@@ -1,4 +1,5 @@
-# <h1 align="center"><a href="https://hilalmuzaki.my.id" target="_blank" alt="Moozaki Space"><img src="/public/img/platform-icon+developer.png" alt="Moozaki Space Logo" width="400"></a></h1>
+![Moozaki Metrics Logo - light mode](/public/img/platform-icon+developer-lightmode.png#gh-light-mode-only)
+![Moozaki Metrics Logo - dark mode](/public/img/platform-icon+developer-darkmode.png#gh-dark-mode-only)
 
 Moozaki Space is a portfolio and news platform that can help you showcase your best work.
 
