@@ -1,8 +1,15 @@
-![Moozaki Metrics Logo - light mode](/public/img/platform-icon+developer-lightmode.png#gh-light-mode-only)
-![Moozaki Metrics Logo - dark mode](/public/img/platform-icon+developer-darkmode.png#gh-dark-mode-only)
+<div align="center">
+  <a href="https://hilalmuzaki.my.id">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="/public/img/platform-icon-developer-darkmode.png">
+      <source media="(prefers-color-scheme: light)" srcset="/public/img/platform-icon-developer-lightmode.png">
+      <img src="/public/img/platform-icon-developer-lightmode.png" alt="Moozaki Metrics" width="400">
+    </picture>
+  </a>
+</div>
 
 <h1>About Moozaki Space</h1>
-Moozaki Space is a portfolio and news platform that can help you showcase your best work.
+<p>Moozaki Space is a portfolio and news platform that can help you showcase your best work.</p>
 
 <br>
 
