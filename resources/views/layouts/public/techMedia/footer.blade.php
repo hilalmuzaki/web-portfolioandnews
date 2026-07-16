@@ -15,7 +15,7 @@
                 <div class="flex space-x-4 sm:space-x-5 lg:space-x-6">
                     <a href="https://wa.me/6289612812239?text=Hi%20Hilal" target="_blank" rel="noopener noreferrer"><x-bi-whatsapp
                             class="standard-icon-link-logo-1" /></a>
-                    <a href="mailto:hilalmwork@gmail.com" target="_blank" rel="noopener noreferrer"><x-bi-envelope class="standard-icon-link-logo-1" /></a>
+                    <a href="mailto:hilalmuzakihilal@gmail.com" target="_blank" rel="noopener noreferrer"><x-bi-envelope class="standard-icon-link-logo-1" /></a>
                     <a href="https://discord.com/users/1238403525403349022" target="_blank" rel="noopener noreferrer"><x-bi-discord
                             class="standard-icon-link-logo-1" /></a>
                     <a href="https://t.me/hilalmuzaki" target="_blank" rel="noopener noreferrer"><x-bi-telegram class="standard-icon-link-logo-1" /></a>
